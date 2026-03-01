@@ -1,0 +1,8 @@
+name: CreativeUtils
+version: '$version'
+
+main: com.github.lukesky19.creativeUtils.CreativeUtils
+api-version: '1.21.11'
+load: STARTUP
+
+authors: [ lukeskywlker19 ]
