@@ -40,6 +40,7 @@ public final class CreativeUtils extends JavaPlugin {
         pluginManager.registerEvents(new HopperMoveItemListener(), this);
         pluginManager.registerEvents(new InventoryItemListener(this), this);
         pluginManager.registerEvents(new InventoryOpenListener(), this);
+        pluginManager.registerEvents(new JukeboxListener(), this);
         pluginManager.registerEvents(new PlayerInteractListener(this), this);
         pluginManager.registerEvents(new ProjectileListener(), this);
         pluginManager.registerEvents(new SignCommandListener(), this);
